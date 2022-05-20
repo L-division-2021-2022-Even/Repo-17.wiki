@@ -21,3 +21,24 @@ TEAM NUMBER- 17
 |18|Do you require this bot for multiple purpose?|NO|       Yes |||
 |19|Speed at which the magnetic and non-magnetic material separates?|5 items per minute|||       Yes |
 |20|At what range of temperature it should work? | 10 to 40 degree Centigrade |       Yes |||
+
+
+Problem Statement 1.1
+
+Design a fully controlled pick-and-place bot specifically designed to separate magnetic and non-magnetic materials using electromagnetic fields for portable pick-and-place.
+
+Problem Statement 1.2
+
+Design a fully controlled pick-and-place bot specifically designed to separate magnetic and non-magnetic materials. Fully controlled by sensors, remotely controlled and tested, includes a rechargeable battery and notifies you when overloaded. Bots operate at temperatures range of 10 and 40 degrees Celsius.
+
+Problem Statement 1.3
+
+Design a fully controlled pick-and-place bot specifically designed to separate magnetic and non-magnetic materials. It has  25 * 18 * 20 dimensions and a 5 volt battery. It has a cruising range of about 10 meters, a pick range of about 20 cm, a carrying capacity of 500 grams, and a rotation axis of  about 120 degrees. It works for about 5 hours and  consists of a battery backup. The maintenance period is about 2 years. Pick up about 5 items at a time.
+
+
+
+Problem Statement 
+
+Design a completely controlled pick and place bot, which is particularly designed to separate magnetic and non-magnetic fabric, which is completely controlled by remote and gesture. It comprises a rechargeable battery and notifies when it is overloaded, which works within the temperature extent of 12-45°C. It's basic measurement must consist  25*18*20cm of dimension, with a fabric made up of plywood, cardboard and plastic. it needs electricity supply upto 3-5volts. the working of machine is around 10m of controller and picking range is around 20cm with hub of turn 120° the machine works on the vital of electromagnet.
+
+ 
