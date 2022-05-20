@@ -2,11 +2,11 @@
 |Serial No.| Subfunctions | Means 1| Means 2 | Means 3| Means 4|
 |----------|--------------|--------|---------|--------|--------|
 |1|picking object by bot|magnet ![magnet](https://user-images.githubusercontent.com/105065174/169545590-0034f516-d181-40bf-ab2f-94ceca79a4ed.jpeg)|  claws ![claws](https://user-images.githubusercontent.com/105065174/169546721-de6a03e1-a729-4c9a-b070-8bcc1e81d25b.jpeg)|suction|water preesure|
-|2|Dispence the object by bot|demagnetise|claws|deflation|water pressure|
-|3|bot moving|wheels|conveyor belt|bearings ![Bearings](https://user-images.githubusercontent.com/105065174/169548392-ca42ce7a-6a3c-461c-93f9-4c253d2dc891.jpeg)|air pressure|
-|4|speed control of bot|gear box|resistance ![Resistance](https://user-images.githubusercontent.com/105065174/169549087-899241b9-20f2-451f-853b-46076d58c65d.jpeg)|brakes ![Break](https://user-images.githubusercontent.com/105065174/169548036-9d717048-b0d3-4f58-a0de-a9dcb25dc0f5.jpeg)||
+|2|Dispence the object by bot|demagnetise ![Demagnetised](https://user-images.githubusercontent.com/105065174/169551569-377751e5-5f34-4cee-b3b3-81b32400eef2.jpeg)|claws|deflation|water pressure|
+|3|bot moving|wheels ![wheels](https://user-images.githubusercontent.com/105065174/169550644-1438d1d4-eb5e-4be0-83c2-a49418466897.jpeg)|conveyor belt ![Conveyor belt](https://user-images.githubusercontent.com/105065174/169550182-e871404e-8fa2-4865-b4ec-3c0a6a3d1c01.jpeg)|bearings ![Bearings](https://user-images.githubusercontent.com/105065174/169548392-ca42ce7a-6a3c-461c-93f9-4c253d2dc891.jpeg)|air pressure|
+|4|speed control of bot|gear box ![gear box](https://user-images.githubusercontent.com/105065174/169549914-2aed6bde-7ff0-46db-a5e6-b63aea425dfc.jpeg)|resistance ![Resistance](https://user-images.githubusercontent.com/105065174/169549087-899241b9-20f2-451f-853b-46076d58c65d.jpeg)|brakes ![Break](https://user-images.githubusercontent.com/105065174/169548036-9d717048-b0d3-4f58-a0de-a9dcb25dc0f5.jpeg)||
 |5|battery supply to bot|rechargeble|unrechargeble|direct supply||
-|6|Controling the bot|signal|voice|app||
+|6|Controling the bot|signal|voice|app ![app](https://user-images.githubusercontent.com/105065174/169551039-ab6bf174-daa5-4998-b06e-d7599c53b3cc.jpeg)||
 |7|magnet in bot arm|electro magnet|permanent magnet||
-|8|signals from controller|aurdino ![aurdino](https://user-images.githubusercontent.com/105065174/169545987-01fc4621-1007-485c-98f5-4a7d0942fff7.jpeg)|antenna||
+|8|signals from controller|aurdino ![aurdino](https://user-images.githubusercontent.com/105065174/169545987-01fc4621-1007-485c-98f5-4a7d0942fff7.jpeg)|antenna ![anntena](https://user-images.githubusercontent.com/105065174/169551847-2bc5df98-76a9-4e44-bc92-d29f4f568084.jpeg)||
 |9|location of bot| GPS. ![GPS](https://user-images.githubusercontent.com/105065174/169546269-015bd9c6-0936-4e45-aca8-ce5c8cd8bd3f.jpeg)|light ![light](https://user-images.githubusercontent.com/105065174/169548709-94c8ae36-9785-4a27-85f1-d006f7159732.jpeg)|voice|
