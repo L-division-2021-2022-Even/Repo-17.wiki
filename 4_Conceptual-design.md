@@ -26,3 +26,8 @@
 |8|Signals from Controller |Arduino ![aurdino](https://user-images.githubusercontent.com/105065174/169545987-01fc4621-1007-485c-98f5-4a7d0942fff7.jpeg)|Antenna ![image](https://user-images.githubusercontent.com/105264588/169565075-6f55931e-1caa-44ce-b685-2eba739193fc.png)
 |9|Location|GPS![image](https://user-images.githubusercontent.com/105264588/169565468-b811a728-aab6-48e3-9b9f-89efd6a754de.png)|Light ![light](https://user-images.githubusercontent.com/105065174/169548709-94c8ae36-9785-4a27-85f1-d006f7159732.jpeg)|sound from bot![image](https://user-images.githubusercontent.com/105264588/169564330-379a1d91-ea1a-42e6-be32-93250e1dfce2.png)
 |
+
+
+# FUNCTION TREE
+
+![function tree](https://user-images.githubusercontent.com/105065174/169841017-826b5efe-6046-479d-8ce5-033417ea7319.jpeg)
