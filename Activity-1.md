@@ -11,4 +11,5 @@
 |8| distance of control |  It ought to be work in long range.|
 |9| display light | flexibility of arm |
 |10| location of bot | GPS location |
-|11| more carring capacity | have upper hand for carrying |
+|11| more carring capacity | -|
+|12| Children safety | -|
