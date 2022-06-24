@@ -1,0 +1,27 @@
+## VIRTUAL IMPLEMENTATION RESPONSIBILITIES 
+
+SI NO | SUBSYSTEM | NAME OF STUDENT |
+------|-----------|-----------------|
+1|ARM|SHANKAR|
+ | | | SNEHA|
+2|BASE|DHEERAJ|
+| | | BHUSHAN|
+
+
+# BILL OF MATERIAL (BMO)
+
+| SL NO |SUB-SYSTEM | MATERIAL NAME | QUANTITY | SPECIFICATION | IMAGE | BILL| 
+|-------|-----------|---------------|----------|---------------|-------|-----|
+| 1| ARM | AURDINO | 1 | AURDINO 2560 | ![image](https://user-images.githubusercontent.com/105065174/175467621-f92b7418-9186-4495-93ac-7820c5154308.png) | 2500/- |
+| | | Acrylic sheet | 10 | - | ![image](https://user-images.githubusercontent.com/105065174/175467878-7e9b65b0-ca50-456c-adf0-8c0d672c6533.png) | 250/-|
+| | | Servo motor | 4 | - | ![image](https://user-images.githubusercontent.com/105065174/175468149-ba22ae31-7847-43ca-b4f1-bcee277edfe0.png) | 300/- |
+| | | Bread-board | 1 | - | ![image](https://user-images.githubusercontent.com/105065174/175468492-208526c5-5529-4df7-a668-8c2cdcd0394e.png) | 60/-|
+| | | Jumper wires | 20 | -| ![image](https://user-images.githubusercontent.com/105065174/175468672-4b02b0e6-13a6-4e0c-9c42-c0d03d8621c5.png)| 60/-|
+| | | Nuts and bolts | 15 | -| ![image](https://user-images.githubusercontent.com/105065174/175468817-09fec5a6-7c48-48ab-8b9d-0313d445a030.png)| 5/-|
+
+
+
+
+
+
+
